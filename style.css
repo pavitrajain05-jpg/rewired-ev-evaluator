@@ -1,0 +1,336 @@
+css
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#000;
+  color:#fff;
+  font-family:Arial,sans-serif;
+  padding:30px 15px;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+
+.page-header{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.top-logo{
+  width:220px;
+  margin-bottom:15px;
+}
+
+h1{
+  color:#ffd400;
+  margin-bottom:8px;
+}
+
+.subtitle{
+  color:#999;
+}
+
+.card{
+  background:#0d0d0d;
+  border:1px solid #222;
+  border-radius:20px;
+  padding:25px;
+  margin-bottom:30px;
+}
+
+.section-title{
+  color:#ffd400;
+  margin-bottom:20px;
+}
+
+label{
+  display:block;
+  color:#ffd400;
+  margin-bottom:8px;
+  margin-top:10px;
+  font-size:15px;
+}
+
+input,
+select{
+  width:100%;
+  padding:16px;
+  margin-bottom:15px;
+  background:#161616;
+  color:white;
+  border:1px solid #2a2a2a;
+  border-radius:12px;
+  font-size:16px;
+}
+
+input:focus,
+select:focus{
+  outline:none;
+  border-color:#ffd400;
+}
+
+button{
+  width:100%;
+  padding:18px;
+  border:none;
+  border-radius:12px;
+  background:#ffd400;
+  color:#000;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  opacity:.95;
+}
+
+#result{
+  margin-top:25px;
+}
+
+.result-card{
+  background:#0d0d0d;
+  border:1px solid #222;
+  border-radius:24px;
+  padding:35px;
+}
+
+.report-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+}
+
+.report-logo{
+  width:180px;
+}
+
+.customer-box{
+  background:#151515;
+  border:1px solid #252525;
+  border-radius:16px;
+  padding:20px;
+  margin-bottom:25px;
+}
+
+.customer-box h3{
+  color:#ffd400;
+  margin-bottom:10px;
+}
+
+.customer-box p{
+  color:#ccc;
+  margin-bottom:6px;
+}
+
+.vehicle-section{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:40px;
+}
+
+.label{
+  color:#9e9e9e;
+  font-size:13px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.big-price{
+  font-size:72px;
+  font-weight:800;
+  color:#ffd400;
+  margin-top:10px;
+}
+
+.vehicle-info{
+  margin-top:10px;
+  color:#bdbdbd;
+  font-size:18px;
+}
+
+.percent-box{
+  background:#151515;
+  padding:20px;
+  border-radius:18px;
+  min-width:170px;
+  text-align:center;
+  color:#32d16d;
+  font-size:52px;
+  font-weight:bold;
+}
+
+.percent-box span{
+  display:block;
+  color:#aaa;
+  font-size:13px;
+  margin-top:6px;
+}
+
+.vehicle-image{
+  flex-shrink:0;
+}
+
+.vehicle-image img{
+  width:280px;
+  max-width:100%;
+}
+
+.progress-wrapper{
+  margin:25px 0;
+}
+
+.progress-bar{
+  width:100%;
+  height:16px;
+  background:#1a1a1a;
+  border-radius:30px;
+  overflow:hidden;
+}
+
+.progress-fill{
+  height:100%;
+  background:linear-gradient(
+    90deg,
+    #ffd400,
+    #ffb700
+  );
+}
+
+.breakdown{
+  margin-top:20px;
+}
+
+.row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 0;
+  font-size:18px;
+}
+
+.row span:last-child{
+  font-weight:bold;
+}
+
+.positive{
+  color:#32d16d;
+}
+
+.negative{
+  color:#ff5c5c;
+}
+
+.breakdown hr{
+  border:none;
+  border-top:1px solid #2d2d2d;
+  margin:15px 0;
+}
+
+.total{
+  color:#ff9d2e;
+  font-weight:bold;
+}
+
+.payout{
+  color:#ffd400;
+  font-size:24px;
+  font-weight:bold;
+}
+
+.disclaimer{
+  margin-top:20px;
+  color:#999;
+  font-size:13px;
+  line-height:1.6;
+}
+
+.timestamp{
+  margin-top:15px;
+  color:#777;
+  font-size:13px;
+}
+
+.action-buttons{
+  display:flex;
+  gap:15px;
+  margin-top:25px;
+}
+
+.pdf-btn{
+  flex:1;
+  background:#1f1f1f;
+  color:#fff;
+  border:1px solid #333;
+}
+
+.pdf-btn:hover{
+  background:#2b2b2b;
+}
+
+.whatsapp-btn{
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-decoration:none;
+  background:#25D366;
+  color:white;
+  border-radius:12px;
+  font-weight:bold;
+  font-size:16px;
+  padding:18px;
+}
+
+.whatsapp-btn:hover{
+  opacity:.9;
+}
+
+@media(max-width:768px){
+
+  .top-logo{
+    width:170px;
+  }
+
+  .report-top{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .vehicle-section{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .big-price{
+    font-size:52px;
+  }
+
+  .percent-box{
+    width:100%;
+    font-size:40px;
+  }
+
+  .vehicle-image img{
+    width:220px;
+  }
+
+  .action-buttons{
+    flex-direction:column;
+  }
+
+  .row{
+    font-size:15px;
+  }
+}
+
