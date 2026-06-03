@@ -369,6 +369,12 @@ function getVehicleImage(model){
   }
 
   if(
+    name.includes("S1 Pro Gen 2")
+  ){
+    return "images/olas1pro2ndgeneration.avif";
+  }
+
+  if(
     name.includes("primus")
   ){
     return "images/primus.jpg";
